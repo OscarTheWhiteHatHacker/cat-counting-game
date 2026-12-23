@@ -7,6 +7,20 @@
         <link rel="stylesheet" href="styles.css">  
     </head>
     <body>
+        <div class="game">
+            <div class="hud">
+                <span>Round: <span id="round">1</span></span>
+                <span>Score: <span id="score">0</span></span>
+                <span>Streak: <span id="streak">0</span></span>
+            </div>
 
+            <div class="field" id="field" aria-label="Play area with cats"> </div>
+
+            <form class="controls" id="guess-form">
+                <input type="number" id ="guess" min="0" max="50" placeholder="Count" required />
+                <button type="submit">Check</button>
+                <button type="button" class="secondary" id="next-button">Skip / Next</button>
+        </form>
+        </div>
     </body>
 </html>

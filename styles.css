@@ -7,7 +7,7 @@ body {
     background: #faf6f0;
 }
 .game {
-    width: min(520px, 90vw);
+    width: min(1800px, 90vw);
     background: #fff;
     padding: 24px;
     border-radius: 16px;
@@ -22,7 +22,7 @@ body {
 }
 .field {
     position: relative;
-    height: 300px;
+    height: 1038px;
     border: 2px dashed #e5dccf;
     border-radius: 12px;
     overflow: hidden;
@@ -64,6 +64,6 @@ button.secondary {
 }
 #feedback {
     min-height: 24px;
-    margin-top: 14px;
+    margin-top:14px;
     font-weight: 600;
 }
