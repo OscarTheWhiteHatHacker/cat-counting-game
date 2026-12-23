@@ -97,6 +97,7 @@ input {
     border-right: 1.5px solid var(--ink);
     border-radius: 0;
     outline: none;
+    appearance: textfield;
     -moz-appearance: textfield;
 }
 input::placeholder {

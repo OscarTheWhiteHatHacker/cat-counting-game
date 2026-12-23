@@ -8,20 +8,24 @@
     </head>
     <body>
         <div class="game">
-            <div class="hud">
+            <header class="hud">
                 <span class="title">Count the cats!</span>
                 <span>Round: <strong id="round">1</strong></span>
                 <span>Score: <strong id="score">0</strong></span>
                 <span>Streak: <strong id="streak">0</strong></span>
-            </div>
+            </header>
 
             <div class="field" id="field" aria-label="Play area with cats"> </div>
-
-            <form class="controls" id="guess-form">
-                <input type="number" id ="guess" min="0" max="50" placeholder="Count" required />
-                <button type="submit">Check</button>
-                <button type="button" class="secondary" id="next-button">Skip / Next</button>
-        </form>
+            <div class="dock">
+                <div id="feedback" role="alert" aria-live="polite"></div>
+                <form class="controls" id="guess-form">
+                    <input type="number" id ="guess" min="0" max="50" placeholder="Count" required />
+                    <button type="submit">Check</button>
+                    <button type="button" class="secondary" id="next-button">Skip</button>
+                </form>
+                <div id="feedback" role="astatus"></div>
+            </div>
         </div>
+        <script src="script.js"></script>
     </body>
 </html>
